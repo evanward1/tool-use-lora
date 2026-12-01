@@ -78,4 +78,4 @@ python evaluate.py tuned adapter results/tuned.json
 python summarize.py
 ```
 
-`adapter/` holds the trained LoRA weights, saved in fp16.
+The trained adapter weights (17 MB, fp16) are not in this repo because the GitHub web upload failed for the binary file. `adapter/adapter_config.json` holds the LoRA config, and `python train.py` regenerates the weights in about 20 minutes on 2 CPU cores. Training is not bit-for-bit deterministic across machines, so a re-run may differ slightly from the numbers above.
