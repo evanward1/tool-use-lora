@@ -1,0 +1,132 @@
+{
+ "base": {
+  "original_24": {
+   "n": 24,
+   "correct": 5,
+   "acc": 0.208,
+   "ci95": [
+    0.083,
+    0.375
+   ],
+   "by_cat": {
+    "calc": "1/4",
+    "lookup": "0/4",
+    "multistep": "0/4",
+    "recovery": "0/4",
+    "missing": "1/4",
+    "no_tool": "3/4"
+   },
+   "tool_calls": 0,
+   "format_errors": 1,
+   "recovered": "0/4",
+   "tool_on_no_tool": "0/4"
+  },
+  "heldout_36": {
+   "n": 36,
+   "correct": 6,
+   "acc": 0.167,
+   "ci95": [
+    0.056,
+    0.278
+   ],
+   "by_cat": {
+    "calc": "0/6",
+    "lookup": "0/6",
+    "recovery": "0/6",
+    "multistep": "0/6",
+    "missing": "1/6",
+    "no_tool": "5/6"
+   },
+   "tool_calls": 0,
+   "format_errors": 4,
+   "recovered": "0/6",
+   "tool_on_no_tool": "0/6"
+  },
+  "all_60": {
+   "n": 60,
+   "correct": 11,
+   "acc": 0.183,
+   "ci95": [
+    0.1,
+    0.283
+   ],
+   "by_cat": {
+    "calc": "1/10",
+    "lookup": "0/10",
+    "multistep": "0/10",
+    "recovery": "0/10",
+    "missing": "2/10",
+    "no_tool": "8/10"
+   },
+   "tool_calls": 0,
+   "format_errors": 5,
+   "recovered": "0/10",
+   "tool_on_no_tool": "0/10"
+  }
+ },
+ "tuned": {
+  "original_24": {
+   "n": 24,
+   "correct": 22,
+   "acc": 0.917,
+   "ci95": [
+    0.792,
+    1.0
+   ],
+   "by_cat": {
+    "calc": "4/4",
+    "lookup": "4/4",
+    "multistep": "3/4",
+    "recovery": "4/4",
+    "missing": "4/4",
+    "no_tool": "3/4"
+   },
+   "tool_calls": 31,
+   "format_errors": 0,
+   "recovered": "4/4",
+   "tool_on_no_tool": "0/4"
+  },
+  "heldout_36": {
+   "n": 36,
+   "correct": 32,
+   "acc": 0.889,
+   "ci95": [
+    0.778,
+    0.972
+   ],
+   "by_cat": {
+    "calc": "6/6",
+    "lookup": "6/6",
+    "recovery": "5/6",
+    "multistep": "4/6",
+    "missing": "6/6",
+    "no_tool": "5/6"
+   },
+   "tool_calls": 48,
+   "format_errors": 1,
+   "recovered": "6/6",
+   "tool_on_no_tool": "0/6"
+  },
+  "all_60": {
+   "n": 60,
+   "correct": 54,
+   "acc": 0.9,
+   "ci95": [
+    0.817,
+    0.967
+   ],
+   "by_cat": {
+    "calc": "10/10",
+    "lookup": "10/10",
+    "multistep": "7/10",
+    "recovery": "9/10",
+    "missing": "10/10",
+    "no_tool": "8/10"
+   },
+   "tool_calls": 79,
+   "format_errors": 1,
+   "recovered": "10/10",
+   "tool_on_no_tool": "0/10"
+  }
+ }
+}
