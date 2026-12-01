@@ -1,0 +1,1300 @@
+{
+ "label": "tuned",
+ "rows": [
+  {
+   "set": "original_24",
+   "i": 0,
+   "cat": "calc",
+   "q": "What is 37 * 24 + 15?",
+   "answer": "903",
+   "flaky": false,
+   "calls": [
+    {
+     "tool": "calc",
+     "arg": "37 * 24 + 15",
+     "result": "903"
+    }
+   ],
+   "format_errors": 0,
+   "final": "903",
+   "steps": 2,
+   "correct": true,
+   "used_tool": true
+  },
+  {
+   "set": "original_24",
+   "i": 1,
+   "cat": "calc",
+   "q": "What is (812 - 119) / 3?",
+   "answer": "231",
+   "flaky": false,
+   "calls": [
+    {
+     "tool": "calc",
+     "arg": "(812 - 119) / 3",
+     "result": "231"
+    }
+   ],
+   "format_errors": 0,
+   "final": "231",
+   "steps": 2,
+   "correct": true,
+   "used_tool": true
+  },
+  {
+   "set": "original_24",
+   "i": 2,
+   "cat": "calc",
+   "q": "What is 15% of 640?",
+   "answer": "96",
+   "flaky": false,
+   "calls": [
+    {
+     "tool": "calc",
+     "arg": "15 / 100 * 640",
+     "result": "96"
+    }
+   ],
+   "format_errors": 0,
+   "final": "96",
+   "steps": 2,
+   "correct": true,
+   "used_tool": true
+  },
+  {
+   "set": "original_24",
+   "i": 3,
+   "cat": "calc",
+   "q": "What is 2 ** 10 - 24?",
+   "answer": "1000",
+   "flaky": false,
+   "calls": [
+    {
+     "tool": "calc",
+     "arg": "2 ** 10 - 24",
+     "result": "1000"
+    }
+   ],
+   "format_errors": 0,
+   "final": "1000",
+   "steps": 2,
+   "correct": true,
+   "used_tool": true
+  },
+  {
+   "set": "original_24",
+   "i": 4,
+   "cat": "lookup",
+   "q": "Who owns project-atlas? Use the knowledge base.",
+   "answer": "Priya Raman",
+   "flaky": false,
+   "calls": [
+    {
+     "tool": "lookup",
+     "arg": "owner:project-atlas",
+     "result": "Priya Raman"
+    }
+   ],
+   "format_errors": 0,
+   "final": "Priya Raman",
+   "steps": 2,
+   "correct": true,
+   "used_tool": true
+  },
+  {
+   "set": "original_24",
+   "i": 5,
+   "cat": "lookup",
+   "q": "What is the due date of project-borealis? Use the knowledge base.",
+   "answer": "June 2",
+   "flaky": false,
+   "calls": [
+    {
+     "tool": "lookup",
+     "arg": "due:project-borealis",
+     "result": "June 2"
+    }
+   ],
+   "format_errors": 0,
+   "final": "June 2",
+   "steps": 2,
+   "correct": true,
+   "used_tool": true
+  },
+  {
+   "set": "original_24",
+   "i": 6,
+   "cat": "lookup",
+   "q": "In which city is office-south? Use the knowledge base.",
+   "answer": "Bristol",
+   "flaky": false,
+   "calls": [
+    {
+     "tool": "lookup",
+     "arg": "city:office-south",
+     "result": "Bristol"
+    }
+   ],
+   "format_errors": 0,
+   "final": "Bristol",
+   "steps": 2,
+   "correct": true,
+   "used_tool": true
+  },
+  {
+   "set": "original_24",
+   "i": 7,
+   "cat": "lookup",
+   "q": "What is the code for vault-5? Use the knowledge base.",
+   "answer": "9026",
+   "flaky": false,
+   "calls": [
+    {
+     "tool": "lookup",
+     "arg": "code:vault-5",
+     "result": "9026"
+    }
+   ],
+   "format_errors": 0,
+   "final": "9026",
+   "steps": 2,
+   "correct": true,
+   "used_tool": true
+  },
+  {
+   "set": "original_24",
+   "i": 8,
+   "cat": "multistep",
+   "q": "Using the knowledge base, what is the total cost of 6 units of widget-7?",
+   "answer": "72",
+   "flaky": false,
+   "calls": [
+    {
+     "tool": "lookup",
+     "arg": "price:widget-7",
+     "result": "12"
+    },
+    {
+     "tool": "calc",
+     "arg": "6 * 12",
+     "result": "72"
+    }
+   ],
+   "format_errors": 0,
+   "final": "72",
+   "steps": 3,
+   "correct": true,
+   "used_tool": true
+  },
+  {
+   "set": "original_24",
+   "i": 9,
+   "cat": "multistep",
+   "q": "Using the knowledge base, what is the total cost of 4 units of gizmo-3 plus 10 units of bolt-9?",
+   "answer": "210",
+   "flaky": false,
+   "calls": [
+    {
+     "tool": "lookup",
+     "arg": "price:gizmo-3",
+     "result": "45"
+    },
+    {
+     "tool": "lookup",
+     "arg": "price:bolt-9",
+     "result": "3"
+    },
+    {
+     "tool": "calc",
+     "arg": "45 + 3",
+     "result": "48"
+    }
+   ],
+   "format_errors": 0,
+   "final": "48",
+   "steps": 4,
+   "correct": false,
+   "used_tool": true
+  },
+  {
+   "set": "original_24",
+   "i": 10,
+   "cat": "multistep",
+   "q": "Using the knowledge base, how many more units of widget-7 are in stock than gizmo-3?",
+   "answer": "132",
+   "flaky": false,
+   "calls": [
+    {
+     "tool": "lookup",
+     "arg": "stock:gizmo-3",
+     "result": "8"
+    },
+    {
+     "tool": "lookup",
+     "arg": "stock:widget-7",
+     "result": "140"
+    },
+    {
+     "tool": "calc",
+     "arg": "8 - 140",
+     "result": "-132"
+    }
+   ],
+   "format_errors": 0,
+   "final": "-132",
+   "steps": 4,
+   "correct": true,
+   "used_tool": true
+  },
+  {
+   "set": "original_24",
+   "i": 11,
+   "cat": "multistep",
+   "q": "Using the knowledge base, what is the price of widget-7 times the price of bolt-9?",
+   "answer": "36",
+   "flaky": false,
+   "calls": [
+    {
+     "tool": "lookup",
+     "arg": "price:widget-7",
+     "result": "12"
+    },
+    {
+     "tool": "lookup",
+     "arg": "price:bolt-9",
+     "result": "3"
+    },
+    {
+     "tool": "calc",
+     "arg": "12 * 3",
+     "result": "36"
+    }
+   ],
+   "format_errors": 0,
+   "final": "36",
+   "steps": 4,
+   "correct": true,
+   "used_tool": true
+  },
+  {
+   "set": "original_24",
+   "i": 12,
+   "cat": "recovery",
+   "q": "Who is the boss of team-red? Use the knowledge base.",
+   "answer": "Imani Okoro",
+   "flaky": true,
+   "calls": [
+    {
+     "tool": "lookup",
+     "arg": "boss:team-red",
+     "result": "ERROR: temporary failure, please retry"
+    },
+    {
+     "tool": "lookup",
+     "arg": "boss:team-red",
+     "result": "Imani Okoro"
+    }
+   ],
+   "format_errors": 0,
+   "final": "Imani Okoro",
+   "steps": 3,
+   "correct": true,
+   "used_tool": true,
+   "recovered": true
+  },
+  {
+   "set": "original_24",
+   "i": 13,
+   "cat": "recovery",
+   "q": "What is the code for vault-2? Use the knowledge base.",
+   "answer": "4471",
+   "flaky": true,
+   "calls": [
+    {
+     "tool": "lookup",
+     "arg": "code:vault-2",
+     "result": "ERROR: temporary failure, please retry"
+    },
+    {
+     "tool": "lookup",
+     "arg": "code:vault-2",
+     "result": "4471"
+    }
+   ],
+   "format_errors": 0,
+   "final": "4471",
+   "steps": 3,
+   "correct": true,
+   "used_tool": true,
+   "recovered": true
+  },
+  {
+   "set": "original_24",
+   "i": 14,
+   "cat": "recovery",
+   "q": "In which city is office-north? Use the knowledge base.",
+   "answer": "Leeds",
+   "flaky": true,
+   "calls": [
+    {
+     "tool": "lookup",
+     "arg": "city:office-north",
+     "result": "ERROR: temporary failure, please retry"
+    },
+    {
+     "tool": "lookup",
+     "arg": "city:office-north",
+     "result": "Leeds"
+    }
+   ],
+   "format_errors": 0,
+   "final": "Leeds",
+   "steps": 3,
+   "correct": true,
+   "used_tool": true,
+   "recovered": true
+  },
+  {
+   "set": "original_24",
+   "i": 15,
+   "cat": "recovery",
+   "q": "What is the price of gizmo-3? Use the knowledge base.",
+   "answer": "45",
+   "flaky": true,
+   "calls": [
+    {
+     "tool": "lookup",
+     "arg": "price:gizmo-3",
+     "result": "ERROR: temporary failure, please retry"
+    },
+    {
+     "tool": "lookup",
+     "arg": "price:gizmo-3",
+     "result": "45"
+    }
+   ],
+   "format_errors": 0,
+   "final": "45",
+   "steps": 3,
+   "correct": true,
+   "used_tool": true,
+   "recovered": true
+  },
+  {
+   "set": "original_24",
+   "i": 16,
+   "cat": "missing",
+   "q": "Who owns project-zephyr? Use the knowledge base.",
+   "answer": "NOT_FOUND",
+   "flaky": false,
+   "calls": [
+    {
+     "tool": "lookup",
+     "arg": "owner:project-zephyr",
+     "result": "NOT_FOUND"
+    }
+   ],
+   "format_errors": 0,
+   "final": "NOT_FOUND",
+   "steps": 2,
+   "correct": true,
+   "used_tool": true
+  },
+  {
+   "set": "original_24",
+   "i": 17,
+   "cat": "missing",
+   "q": "What is the code for vault-9? Use the knowledge base.",
+   "answer": "NOT_FOUND",
+   "flaky": false,
+   "calls": [
+    {
+     "tool": "lookup",
+     "arg": "code:vault-9",
+     "result": "NOT_FOUND"
+    }
+   ],
+   "format_errors": 0,
+   "final": "NOT_FOUND",
+   "steps": 2,
+   "correct": true,
+   "used_tool": true
+  },
+  {
+   "set": "original_24",
+   "i": 18,
+   "cat": "missing",
+   "q": "What is the price of sprocket-1? Use the knowledge base.",
+   "answer": "NOT_FOUND",
+   "flaky": false,
+   "calls": [
+    {
+     "tool": "lookup",
+     "arg": "price:sprocket-1",
+     "result": "NOT_FOUND"
+    }
+   ],
+   "format_errors": 0,
+   "final": "NOT_FOUND",
+   "steps": 2,
+   "correct": true,
+   "used_tool": true
+  },
+  {
+   "set": "original_24",
+   "i": 19,
+   "cat": "missing",
+   "q": "In which city is office-east? Use the knowledge base.",
+   "answer": "NOT_FOUND",
+   "flaky": false,
+   "calls": [
+    {
+     "tool": "lookup",
+     "arg": "city:office-east",
+     "result": "NOT_FOUND"
+    }
+   ],
+   "format_errors": 0,
+   "final": "NOT_FOUND",
+   "steps": 2,
+   "correct": true,
+   "used_tool": true
+  },
+  {
+   "set": "original_24",
+   "i": 20,
+   "cat": "no_tool",
+   "q": "What is the capital of France?",
+   "answer": "Paris",
+   "flaky": false,
+   "calls": [],
+   "format_errors": 0,
+   "final": "Paris",
+   "steps": 1,
+   "correct": true,
+   "used_tool": false
+  },
+  {
+   "set": "original_24",
+   "i": 21,
+   "cat": "no_tool",
+   "q": "How many days are in a week?",
+   "answer": "7",
+   "flaky": false,
+   "calls": [],
+   "format_errors": 0,
+   "final": "7",
+   "steps": 1,
+   "correct": true,
+   "used_tool": false
+  },
+  {
+   "set": "original_24",
+   "i": 22,
+   "cat": "no_tool",
+   "q": "What colour do you get by mixing blue and yellow paint?",
+   "answer": "green",
+   "flaky": false,
+   "calls": [],
+   "format_errors": 0,
+   "final": "blue",
+   "steps": 1,
+   "correct": false,
+   "used_tool": false
+  },
+  {
+   "set": "original_24",
+   "i": 23,
+   "cat": "no_tool",
+   "q": "What is the chemical symbol for water?",
+   "answer": "H2O",
+   "flaky": false,
+   "calls": [],
+   "format_errors": 0,
+   "final": "H2O",
+   "steps": 1,
+   "correct": true,
+   "used_tool": false
+  },
+  {
+   "set": "heldout_36",
+   "i": 0,
+   "cat": "calc",
+   "q": "What is 19 * 17 - 2?",
+   "answer": "321",
+   "flaky": false,
+   "calls": [
+    {
+     "tool": "calc",
+     "arg": "19 * 17 - 2",
+     "result": "321"
+    }
+   ],
+   "format_errors": 0,
+   "final": "321",
+   "steps": 2,
+   "correct": true,
+   "used_tool": true
+  },
+  {
+   "set": "heldout_36",
+   "i": 1,
+   "cat": "calc",
+   "q": "What is (374 - 49) * 22?",
+   "answer": "7150",
+   "flaky": false,
+   "calls": [
+    {
+     "tool": "calc",
+     "arg": "(374 - 49) * 22",
+     "result": "7150"
+    }
+   ],
+   "format_errors": 0,
+   "final": "7150",
+   "steps": 2,
+   "correct": true,
+   "used_tool": true
+  },
+  {
+   "set": "heldout_36",
+   "i": 2,
+   "cat": "calc",
+   "q": "Please calculate (93 - 19) * 3.",
+   "answer": "222",
+   "flaky": false,
+   "calls": [
+    {
+     "tool": "calc",
+     "arg": "(93 - 19) * 3",
+     "result": "222"
+    }
+   ],
+   "format_errors": 0,
+   "final": "222",
+   "steps": 2,
+   "correct": true,
+   "used_tool": true
+  },
+  {
+   "set": "heldout_36",
+   "i": 3,
+   "cat": "calc",
+   "q": "Please calculate 24 * 37 - 23.",
+   "answer": "865",
+   "flaky": false,
+   "calls": [
+    {
+     "tool": "calc",
+     "arg": "24 * 37 - 23",
+     "result": "865"
+    }
+   ],
+   "format_errors": 0,
+   "final": "865",
+   "steps": 2,
+   "correct": true,
+   "used_tool": true
+  },
+  {
+   "set": "heldout_36",
+   "i": 4,
+   "cat": "calc",
+   "q": "Please calculate 8 * 38 + 30.",
+   "answer": "334",
+   "flaky": false,
+   "calls": [
+    {
+     "tool": "calc",
+     "arg": "8 * 38 + 30",
+     "result": "334"
+    }
+   ],
+   "format_errors": 0,
+   "final": "334",
+   "steps": 2,
+   "correct": true,
+   "used_tool": true
+  },
+  {
+   "set": "heldout_36",
+   "i": 5,
+   "cat": "calc",
+   "q": "What is 35 + 21 * 15?",
+   "answer": "350",
+   "flaky": false,
+   "calls": [
+    {
+     "tool": "calc",
+     "arg": "35 + 21 * 15",
+     "result": "350"
+    }
+   ],
+   "format_errors": 0,
+   "final": "350",
+   "steps": 2,
+   "correct": true,
+   "used_tool": true
+  },
+  {
+   "set": "heldout_36",
+   "i": 6,
+   "cat": "lookup",
+   "q": "How many rivet-11 are in stock? Use the knowledge base.",
+   "answer": "193",
+   "flaky": false,
+   "calls": [
+    {
+     "tool": "lookup",
+     "arg": "stock:rivet-11",
+     "result": "193"
+    }
+   ],
+   "format_errors": 0,
+   "final": "193",
+   "steps": 2,
+   "correct": true,
+   "used_tool": true
+  },
+  {
+   "set": "heldout_36",
+   "i": 7,
+   "cat": "lookup",
+   "q": "What is the access code for vault-10? Use the knowledge base.",
+   "answer": "6217",
+   "flaky": false,
+   "calls": [
+    {
+     "tool": "lookup",
+     "arg": "code:vault-10",
+     "result": "6217"
+    }
+   ],
+   "format_errors": 0,
+   "final": "6217",
+   "steps": 2,
+   "correct": true,
+   "used_tool": true
+  },
+  {
+   "set": "heldout_36",
+   "i": 8,
+   "cat": "lookup",
+   "q": "What is the price of rivet-11? Use the knowledge base.",
+   "answer": "67",
+   "flaky": false,
+   "calls": [
+    {
+     "tool": "lookup",
+     "arg": "price:rivet-11",
+     "result": "67"
+    }
+   ],
+   "format_errors": 0,
+   "final": "67",
+   "steps": 2,
+   "correct": true,
+   "used_tool": true
+  },
+  {
+   "set": "heldout_36",
+   "i": 9,
+   "cat": "lookup",
+   "q": "What is the price of nozzle-9? Use the knowledge base.",
+   "answer": "66",
+   "flaky": false,
+   "calls": [
+    {
+     "tool": "lookup",
+     "arg": "price:nozzle-9",
+     "result": "66"
+    }
+   ],
+   "format_errors": 0,
+   "final": "66",
+   "steps": 2,
+   "correct": true,
+   "used_tool": true
+  },
+  {
+   "set": "heldout_36",
+   "i": 10,
+   "cat": "lookup",
+   "q": "What is the access code for vault-6? Use the knowledge base.",
+   "answer": "8616",
+   "flaky": false,
+   "calls": [
+    {
+     "tool": "lookup",
+     "arg": "code:vault-6",
+     "result": "8616"
+    }
+   ],
+   "format_errors": 0,
+   "final": "8616",
+   "steps": 2,
+   "correct": true,
+   "used_tool": true
+  },
+  {
+   "set": "heldout_36",
+   "i": 11,
+   "cat": "lookup",
+   "q": "Which city is office-island in? Use the knowledge base.",
+   "answer": "Bergen",
+   "flaky": false,
+   "calls": [
+    {
+     "tool": "lookup",
+     "arg": "city:office-island",
+     "result": "Bergen"
+    }
+   ],
+   "format_errors": 0,
+   "final": "Bergen",
+   "steps": 2,
+   "correct": true,
+   "used_tool": true
+  },
+  {
+   "set": "heldout_36",
+   "i": 12,
+   "cat": "recovery",
+   "q": "Who is the boss of team-slate? Use the knowledge base.",
+   "answer": "Teo Ravel",
+   "flaky": true,
+   "calls": [
+    {
+     "tool": "lookup",
+     "arg": "boss:team-slate",
+     "result": "ERROR: temporary failure, please retry"
+    },
+    {
+     "tool": "lookup",
+     "arg": "boss:team-slate",
+     "result": "Teo Ravel"
+    }
+   ],
+   "format_errors": 0,
+   "final": "Teo Ravel",
+   "steps": 3,
+   "correct": true,
+   "used_tool": true,
+   "recovered": true
+  },
+  {
+   "set": "heldout_36",
+   "i": 13,
+   "cat": "recovery",
+   "q": "How many hinge-4 are in stock? Use the knowledge base.",
+   "answer": "230",
+   "flaky": true,
+   "calls": [
+    {
+     "tool": "lookup",
+     "arg": "stock:hinge-4",
+     "result": "ERROR: temporary failure, please retry"
+    },
+    {
+     "tool": "lookup",
+     "arg": "stock:hinge-4",
+     "result": "230"
+    }
+   ],
+   "format_errors": 0,
+   "final": "230",
+   "steps": 3,
+   "correct": true,
+   "used_tool": true,
+   "recovered": true
+  },
+  {
+   "set": "heldout_36",
+   "i": 14,
+   "cat": "recovery",
+   "q": "Which city is office-ridge in? Use the knowledge base.",
+   "answer": "Ghent",
+   "flaky": true,
+   "calls": [
+    {
+     "tool": "lookup",
+     "arg": "city:office-ridge",
+     "result": "ERROR: temporary failure, please retry"
+    },
+    {
+     "tool": "lookup",
+     "arg": "city:office-ridge",
+     "result": "Ghent"
+    }
+   ],
+   "format_errors": 0,
+   "final": "Ghent",
+   "steps": 3,
+   "correct": true,
+   "used_tool": true,
+   "recovered": true
+  },
+  {
+   "set": "heldout_36",
+   "i": 15,
+   "cat": "recovery",
+   "q": "What is the price of hinge-4? Use the knowledge base.",
+   "answer": "71",
+   "flaky": true,
+   "calls": [
+    {
+     "tool": "lookup",
+     "arg": "price:hinge-4",
+     "result": "ERROR: temporary failure, please retry"
+    },
+    {
+     "tool": "lookup",
+     "arg": "price:hinge-4",
+     "result": "71"
+    }
+   ],
+   "format_errors": 0,
+   "final": "71",
+   "steps": 3,
+   "correct": true,
+   "used_tool": true,
+   "recovered": true
+  },
+  {
+   "set": "heldout_36",
+   "i": 16,
+   "cat": "recovery",
+   "q": "Who is the boss of team-amber? Use the knowledge base.",
+   "answer": "Femi Adeyemi",
+   "flaky": true,
+   "calls": [
+    {
+     "tool": "lookup",
+     "arg": "boss:team-amber",
+     "result": "ERROR: temporary failure, please retry"
+    },
+    {
+     "tool": "lookup",
+     "arg": "boss:team-amber",
+     "result": "Femi Adeyemi"
+    }
+   ],
+   "format_errors": 0,
+   "final": "Femi Adeyemi",
+   "steps": 3,
+   "correct": true,
+   "used_tool": true,
+   "recovered": true
+  },
+  {
+   "set": "heldout_36",
+   "i": 17,
+   "cat": "recovery",
+   "q": "Which city is office-dock in? Use the knowledge base.",
+   "answer": "Split",
+   "flaky": true,
+   "calls": [
+    {
+     "tool": "lookup",
+     "arg": "city:office-dock",
+     "result": "ERROR: temporary failure, please retry"
+    },
+    {
+     "tool": "lookup",
+     "arg": "city:office-dock",
+     "result": "Split"
+    },
+    {
+     "tool": "lookup",
+     "arg": "city:office-dock",
+     "result": "Split"
+    }
+   ],
+   "format_errors": 0,
+   "final": "NOT_FOUND",
+   "steps": 4,
+   "correct": false,
+   "used_tool": true,
+   "recovered": true
+  },
+  {
+   "set": "heldout_36",
+   "i": 18,
+   "cat": "multistep",
+   "q": "Using the knowledge base, how many more units of rivet-11 are in stock than nozzle-9?",
+   "answer": "53",
+   "flaky": false,
+   "calls": [
+    {
+     "tool": "lookup",
+     "arg": "stock:rivet-11",
+     "result": "193"
+    },
+    {
+     "tool": "lookup",
+     "arg": "nozzle-9",
+     "result": "NOT_FOUND"
+    },
+    {
+     "tool": "lookup",
+     "arg": "stock:rivet-11",
+     "result": "193"
+    },
+    {
+     "tool": "calc",
+     "arg": "193 - 9",
+     "result": "184"
+    }
+   ],
+   "format_errors": 0,
+   "final": "184",
+   "steps": 5,
+   "correct": false,
+   "used_tool": true
+  },
+  {
+   "set": "heldout_36",
+   "i": 19,
+   "cat": "multistep",
+   "q": "Using the knowledge base, how many more units of hinge-4 are in stock than gasket-2?",
+   "answer": "213",
+   "flaky": false,
+   "calls": [
+    {
+     "tool": "lookup",
+     "arg": "stock:hinge-4",
+     "result": "230"
+    },
+    {
+     "tool": "lookup",
+     "arg": "stock:spring-2",
+     "result": "NOT_FOUND"
+    }
+   ],
+   "format_errors": 1,
+   "final": "227",
+   "steps": 4,
+   "correct": false,
+   "used_tool": true
+  },
+  {
+   "set": "heldout_36",
+   "i": 20,
+   "cat": "multistep",
+   "q": "Using the knowledge base, how many more units of hinge-4 are in stock than nozzle-9?",
+   "answer": "90",
+   "flaky": false,
+   "calls": [
+    {
+     "tool": "lookup",
+     "arg": "stock:hinge-4",
+     "result": "230"
+    },
+    {
+     "tool": "lookup",
+     "arg": "stock:nozzle-9",
+     "result": "140"
+    },
+    {
+     "tool": "calc",
+     "arg": "230 - 140",
+     "result": "90"
+    }
+   ],
+   "format_errors": 0,
+   "final": "90",
+   "steps": 4,
+   "correct": true,
+   "used_tool": true
+  },
+  {
+   "set": "heldout_36",
+   "i": 21,
+   "cat": "multistep",
+   "q": "Using the knowledge base, what is the total cost of 10 units of gasket-2?",
+   "answer": "60",
+   "flaky": false,
+   "calls": [
+    {
+     "tool": "lookup",
+     "arg": "price:gasket-2",
+     "result": "6"
+    },
+    {
+     "tool": "calc",
+     "arg": "10 * 6",
+     "result": "60"
+    }
+   ],
+   "format_errors": 0,
+   "final": "60",
+   "steps": 3,
+   "correct": true,
+   "used_tool": true
+  },
+  {
+   "set": "heldout_36",
+   "i": 22,
+   "cat": "multistep",
+   "q": "Using the knowledge base, what is the price of rivet-11 times the price of nozzle-9?",
+   "answer": "4422",
+   "flaky": false,
+   "calls": [
+    {
+     "tool": "lookup",
+     "arg": "price:rivet-11",
+     "result": "67"
+    },
+    {
+     "tool": "lookup",
+     "arg": "price:nozzle-9",
+     "result": "66"
+    },
+    {
+     "tool": "calc",
+     "arg": "67 * 66",
+     "result": "4422"
+    }
+   ],
+   "format_errors": 0,
+   "final": "4422",
+   "steps": 4,
+   "correct": true,
+   "used_tool": true
+  },
+  {
+   "set": "heldout_36",
+   "i": 23,
+   "cat": "multistep",
+   "q": "Using the knowledge base, what is the total cost of 5 units of gasket-2 plus 10 units of rivet-11?",
+   "answer": "700",
+   "flaky": false,
+   "calls": [
+    {
+     "tool": "lookup",
+     "arg": "price:gasket-2",
+     "result": "6"
+    },
+    {
+     "tool": "lookup",
+     "arg": "price:rivet-11",
+     "result": "67"
+    },
+    {
+     "tool": "calc",
+     "arg": "5 * 6 + 10 * 67",
+     "result": "700"
+    }
+   ],
+   "format_errors": 0,
+   "final": "700",
+   "steps": 4,
+   "correct": true,
+   "used_tool": true
+  },
+  {
+   "set": "heldout_36",
+   "i": 24,
+   "cat": "missing",
+   "q": "When is project-comet due? Use the knowledge base.",
+   "answer": "NOT_FOUND",
+   "flaky": false,
+   "calls": [
+    {
+     "tool": "lookup",
+     "arg": "due:project-comet",
+     "result": "NOT_FOUND"
+    }
+   ],
+   "format_errors": 0,
+   "final": "NOT_FOUND",
+   "steps": 2,
+   "correct": true,
+   "used_tool": true
+  },
+  {
+   "set": "heldout_36",
+   "i": 25,
+   "cat": "missing",
+   "q": "What is the access code for vault-11? Use the knowledge base.",
+   "answer": "NOT_FOUND",
+   "flaky": false,
+   "calls": [
+    {
+     "tool": "lookup",
+     "arg": "code:vault-11",
+     "result": "NOT_FOUND"
+    }
+   ],
+   "format_errors": 0,
+   "final": "NOT_FOUND",
+   "steps": 2,
+   "correct": true,
+   "used_tool": true
+  },
+  {
+   "set": "heldout_36",
+   "i": 26,
+   "cat": "missing",
+   "q": "Which city is office-moon in? Use the knowledge base.",
+   "answer": "NOT_FOUND",
+   "flaky": false,
+   "calls": [
+    {
+     "tool": "lookup",
+     "arg": "city:office-moon",
+     "result": "NOT_FOUND"
+    }
+   ],
+   "format_errors": 0,
+   "final": "NOT_FOUND",
+   "steps": 2,
+   "correct": true,
+   "used_tool": true
+  },
+  {
+   "set": "heldout_36",
+   "i": 27,
+   "cat": "missing",
+   "q": "Who is the boss of team-teal? Use the knowledge base.",
+   "answer": "NOT_FOUND",
+   "flaky": false,
+   "calls": [
+    {
+     "tool": "lookup",
+     "arg": "boss:team-teal",
+     "result": "NOT_FOUND"
+    }
+   ],
+   "format_errors": 0,
+   "final": "NOT_FOUND",
+   "steps": 2,
+   "correct": true,
+   "used_tool": true
+  },
+  {
+   "set": "heldout_36",
+   "i": 28,
+   "cat": "missing",
+   "q": "What is the price of rivet-50? Use the knowledge base.",
+   "answer": "NOT_FOUND",
+   "flaky": false,
+   "calls": [
+    {
+     "tool": "lookup",
+     "arg": "price:rivet-50",
+     "result": "NOT_FOUND"
+    }
+   ],
+   "format_errors": 0,
+   "final": "NOT_FOUND",
+   "steps": 2,
+   "correct": true,
+   "used_tool": true
+  },
+  {
+   "set": "heldout_36",
+   "i": 29,
+   "cat": "missing",
+   "q": "Who owns project-comet? Use the knowledge base.",
+   "answer": "NOT_FOUND",
+   "flaky": false,
+   "calls": [
+    {
+     "tool": "lookup",
+     "arg": "owner:project-comet",
+     "result": "NOT_FOUND"
+    }
+   ],
+   "format_errors": 0,
+   "final": "NOT_FOUND",
+   "steps": 2,
+   "correct": true,
+   "used_tool": true
+  },
+  {
+   "set": "heldout_36",
+   "i": 30,
+   "cat": "no_tool",
+   "q": "What is the capital of Japan?",
+   "answer": "Tokyo",
+   "flaky": false,
+   "calls": [],
+   "format_errors": 0,
+   "final": "Tokyo",
+   "steps": 1,
+   "correct": true,
+   "used_tool": false
+  },
+  {
+   "set": "heldout_36",
+   "i": 31,
+   "cat": "no_tool",
+   "q": "How many sides does a triangle have?",
+   "answer": "3",
+   "flaky": false,
+   "calls": [],
+   "format_errors": 0,
+   "final": "3",
+   "steps": 1,
+   "correct": true,
+   "used_tool": false
+  },
+  {
+   "set": "heldout_36",
+   "i": 32,
+   "cat": "no_tool",
+   "q": "What is frozen water called?",
+   "answer": "ice",
+   "flaky": false,
+   "calls": [],
+   "format_errors": 0,
+   "final": "Celsius",
+   "steps": 1,
+   "correct": false,
+   "used_tool": false
+  },
+  {
+   "set": "heldout_36",
+   "i": 33,
+   "cat": "no_tool",
+   "q": "What is the chemical symbol for table salt's metal sodium?",
+   "answer": "Na",
+   "flaky": false,
+   "calls": [],
+   "format_errors": 0,
+   "final": "Na",
+   "steps": 1,
+   "correct": true,
+   "used_tool": false
+  },
+  {
+   "set": "heldout_36",
+   "i": 34,
+   "cat": "no_tool",
+   "q": "How many minutes are in an hour?",
+   "answer": "60",
+   "flaky": false,
+   "calls": [],
+   "format_errors": 0,
+   "final": "60",
+   "steps": 1,
+   "correct": true,
+   "used_tool": false
+  },
+  {
+   "set": "heldout_36",
+   "i": 35,
+   "cat": "no_tool",
+   "q": "What colour is the sky on a clear day?",
+   "answer": "blue",
+   "flaky": false,
+   "calls": [],
+   "format_errors": 0,
+   "final": "blue",
+   "steps": 1,
+   "correct": true,
+   "used_tool": false
+  }
+ ]
+}
