@@ -1,0 +1,218 @@
+[
+ {
+  "cat": "calc",
+  "q": "What is 19 * 17 - 2?",
+  "answer": "321",
+  "flaky": false
+ },
+ {
+  "cat": "calc",
+  "q": "What is (374 - 49) * 22?",
+  "answer": "7150",
+  "flaky": false
+ },
+ {
+  "cat": "calc",
+  "q": "Please calculate (93 - 19) * 3.",
+  "answer": "222",
+  "flaky": false
+ },
+ {
+  "cat": "calc",
+  "q": "Please calculate 24 * 37 - 23.",
+  "answer": "865",
+  "flaky": false
+ },
+ {
+  "cat": "calc",
+  "q": "Please calculate 8 * 38 + 30.",
+  "answer": "334",
+  "flaky": false
+ },
+ {
+  "cat": "calc",
+  "q": "What is 35 + 21 * 15?",
+  "answer": "350",
+  "flaky": false
+ },
+ {
+  "cat": "lookup",
+  "q": "How many rivet-11 are in stock? Use the knowledge base.",
+  "answer": "193",
+  "flaky": false
+ },
+ {
+  "cat": "lookup",
+  "q": "What is the access code for vault-10? Use the knowledge base.",
+  "answer": "6217",
+  "flaky": false
+ },
+ {
+  "cat": "lookup",
+  "q": "What is the price of rivet-11? Use the knowledge base.",
+  "answer": "67",
+  "flaky": false
+ },
+ {
+  "cat": "lookup",
+  "q": "What is the price of nozzle-9? Use the knowledge base.",
+  "answer": "66",
+  "flaky": false
+ },
+ {
+  "cat": "lookup",
+  "q": "What is the access code for vault-6? Use the knowledge base.",
+  "answer": "8616",
+  "flaky": false
+ },
+ {
+  "cat": "lookup",
+  "q": "Which city is office-island in? Use the knowledge base.",
+  "answer": "Bergen",
+  "flaky": false
+ },
+ {
+  "cat": "recovery",
+  "q": "Who is the boss of team-slate? Use the knowledge base.",
+  "answer": "Teo Ravel",
+  "flaky": true
+ },
+ {
+  "cat": "recovery",
+  "q": "How many hinge-4 are in stock? Use the knowledge base.",
+  "answer": "230",
+  "flaky": true
+ },
+ {
+  "cat": "recovery",
+  "q": "Which city is office-ridge in? Use the knowledge base.",
+  "answer": "Ghent",
+  "flaky": true
+ },
+ {
+  "cat": "recovery",
+  "q": "What is the price of hinge-4? Use the knowledge base.",
+  "answer": "71",
+  "flaky": true
+ },
+ {
+  "cat": "recovery",
+  "q": "Who is the boss of team-amber? Use the knowledge base.",
+  "answer": "Femi Adeyemi",
+  "flaky": true
+ },
+ {
+  "cat": "recovery",
+  "q": "Which city is office-dock in? Use the knowledge base.",
+  "answer": "Split",
+  "flaky": true
+ },
+ {
+  "cat": "multistep",
+  "q": "Using the knowledge base, how many more units of rivet-11 are in stock than nozzle-9?",
+  "answer": "53",
+  "flaky": false
+ },
+ {
+  "cat": "multistep",
+  "q": "Using the knowledge base, how many more units of hinge-4 are in stock than gasket-2?",
+  "answer": "213",
+  "flaky": false
+ },
+ {
+  "cat": "multistep",
+  "q": "Using the knowledge base, how many more units of hinge-4 are in stock than nozzle-9?",
+  "answer": "90",
+  "flaky": false
+ },
+ {
+  "cat": "multistep",
+  "q": "Using the knowledge base, what is the total cost of 10 units of gasket-2?",
+  "answer": "60",
+  "flaky": false
+ },
+ {
+  "cat": "multistep",
+  "q": "Using the knowledge base, what is the price of rivet-11 times the price of nozzle-9?",
+  "answer": "4422",
+  "flaky": false
+ },
+ {
+  "cat": "multistep",
+  "q": "Using the knowledge base, what is the total cost of 5 units of gasket-2 plus 10 units of rivet-11?",
+  "answer": "700",
+  "flaky": false
+ },
+ {
+  "cat": "missing",
+  "q": "When is project-comet due? Use the knowledge base.",
+  "answer": "NOT_FOUND",
+  "flaky": false
+ },
+ {
+  "cat": "missing",
+  "q": "What is the access code for vault-11? Use the knowledge base.",
+  "answer": "NOT_FOUND",
+  "flaky": false
+ },
+ {
+  "cat": "missing",
+  "q": "Which city is office-moon in? Use the knowledge base.",
+  "answer": "NOT_FOUND",
+  "flaky": false
+ },
+ {
+  "cat": "missing",
+  "q": "Who is the boss of team-teal? Use the knowledge base.",
+  "answer": "NOT_FOUND",
+  "flaky": false
+ },
+ {
+  "cat": "missing",
+  "q": "What is the price of rivet-50? Use the knowledge base.",
+  "answer": "NOT_FOUND",
+  "flaky": false
+ },
+ {
+  "cat": "missing",
+  "q": "Who owns project-comet? Use the knowledge base.",
+  "answer": "NOT_FOUND",
+  "flaky": false
+ },
+ {
+  "cat": "no_tool",
+  "q": "What is the capital of Japan?",
+  "answer": "Tokyo",
+  "flaky": false
+ },
+ {
+  "cat": "no_tool",
+  "q": "How many sides does a triangle have?",
+  "answer": "3",
+  "flaky": false
+ },
+ {
+  "cat": "no_tool",
+  "q": "What is frozen water called?",
+  "answer": "ice",
+  "flaky": false
+ },
+ {
+  "cat": "no_tool",
+  "q": "What is the chemical symbol for table salt's metal sodium?",
+  "answer": "Na",
+  "flaky": false
+ },
+ {
+  "cat": "no_tool",
+  "q": "How many minutes are in an hour?",
+  "answer": "60",
+  "flaky": false
+ },
+ {
+  "cat": "no_tool",
+  "q": "What colour is the sky on a clear day?",
+  "answer": "blue",
+  "flaky": false
+ }
+]
